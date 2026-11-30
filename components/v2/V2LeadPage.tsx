@@ -47,8 +47,8 @@ export default function V2LeadPage({ title, lead, sections, reassurance, form, v
         <div className="inner lead-light-grid">
           <div className="lead-light-copy">
             {sections.map((s) => (
-              <section className="lead-light-section" key={s.heading}>
-                <h2>{s.heading}</h2>
+              <section className="lead-light-section" key={s.heading || "untitled"}>
+                {s.heading && <h2>{s.heading}</h2>}
                 {s.body && <div className="lead-light-body">{s.body}</div>}
                 {s.items && (
                   <ul className="lead-light-list">

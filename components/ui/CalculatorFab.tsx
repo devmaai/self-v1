@@ -16,7 +16,6 @@ const SHOW_ON = [
   "/climate-controlled-storage",
   "/storage-size-guide",
   "/storage-state-usa",
-  "/find-storage",
 ];
 
 const DISMISS_KEY = "calc-fab-dismissed";

@@ -1754,3 +1754,26 @@
 .calc-fab-close:hover { background: #e2e8f0; color: #16334b; }
 @media (max-width: 640px) { .calc-fab { left: 12px; right: 12px; bottom: 12px; } .calc-fab-link { flex: 1; } }
 @media (prefers-reduced-motion: reduce) { .calc-fab { transition: none; } }
+.v2-home .lead-card .af-field input[type="date"] { color-scheme: light; }
+/* Keep the form card above the navy intro band when the layout stacks on phones */
+@media (max-width: 960px) { .v2-home .lead-light-aside { position: relative; z-index: 2; } }
+
+/* Size calculator showcase card on /find-storage */
+.v2-home .lead-calc-card { display: flex; gap: 20px; padding: 28px; border-radius: 14px; background: #e8f2fa; }
+.v2-home .lead-calc-icon { flex: 0 0 auto; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--rust); color: #fff; }
+.v2-home .lead-calc-copy { min-width: 0; }
+.v2-home .lead-calc-tag { display: inline-block; margin-bottom: 8px; padding: 3px 10px; border-radius: 999px; background: var(--rust); color: #fff; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+.v2-home .lead-light-section .lead-calc-copy h2 { margin: 0 0 8px; font-size: 26px; }
+.v2-home .lead-calc-copy p { margin: 0 0 16px; font-size: 16px; line-height: 1.6; color: var(--slate-600); }
+.v2-home .lead-calc-steps { list-style: none; counter-reset: calc-step; display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; padding: 0; }
+.v2-home .lead-calc-steps li { counter-increment: calc-step; display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px 7px 8px; border-radius: 999px; background: #fff; color: var(--slate-800); font-size: 14px; font-weight: 600; }
+.v2-home .lead-calc-steps li::before { content: counter(calc-step); display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: #0284C7; color: #fff; font-size: 12px; font-weight: 700; }
+.v2-home .lead-calc-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; }
+.v2-home .lead-calc-btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 22px; border-radius: 6px; background: var(--rust); color: #fff !important; font-size: 15px; font-weight: 700; transition: background .2s ease; }
+.v2-home .lead-calc-btn:hover { background: var(--rust-deep); }
+.v2-home .lead-calc-link { color: #0369a1; font-size: 15px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 560px) { .v2-home .lead-calc-card { flex-direction: column; padding: 22px; } .v2-home .lead-calc-btn { width: 100%; justify-content: space-between; } }
+.v2-home .lead-light-body .lead-calc-btn { color: #fff; font-weight: 700; text-decoration: none; }
+.v2-home .lead-light-body .lead-calc-btn:hover { color: #fff; }
+.v2-home .lead-light-body .lead-calc-link { color: #0369a1; font-weight: 600; }
+.v2-home .lead-light-body .lead-calc-link:hover { color: #075985; }
