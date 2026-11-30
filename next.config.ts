@@ -35,6 +35,8 @@ const nextConfig: NextConfig = {
       { source: "/sitemap/sitemap.xml", destination: "/sitemap.xml", permanent: true },
       // Backlink requests are now part of the facility listing page.
       { source: "/request-backlink", destination: "/list-your-facility", permanent: true },
+      // Services live under /services; keep the bare slug from 404ing.
+      { source: "/local-seo-gbp-optimization", destination: "/services/local-seo-gbp-optimization", permanent: true },
       // Retired blog posts: duplicate and off-topic content.
       { source: "/blog/can-you-live-in-a-storage-unit-is-it-legal", destination: "/blog/can-you-live-in-a-storage-unit", permanent: true },
       { source: "/blog/removal-costs-calculator-uk-pickfords-global-network", destination: "/blog", permanent: true },
