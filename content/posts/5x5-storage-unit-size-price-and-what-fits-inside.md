@@ -7,6 +7,7 @@ date: "2026-10-03"
 excerpt: "Introduction A 5x5 storage unit gives you 25 square feet of floor space, about the size of a large walk-in closet, and it typically rents for $35 to $55 a "
 url: "/blog/5x5-storage-unit/"
 published: true
+updated: "2026-12-16"
 ---
 
 **Introduction**
@@ -145,3 +146,13 @@ What is the difference between a 5x5 and a 5x10 storage unit? A 5x5 offers 25 sq
 Is a 5x8 storage unit a better option than a 5x5? It can be, if you need just a bit more room than a 5x5 offers but do not need a full 5x10. Not every facility carries this in-between size, so check local availability first.
 
 Do 5x5 storage units come with climate control? Many do, usually for an extra $15 to $30 a month. It is worth it for documents, electronics, or anything sensitive to heat and humidity.
+
+What does a 5x5 storage unit look like? It looks like a large walk-in closet: a 5 by 5 foot floor with a standard 8 to 10 foot ceiling, usually behind a small roll-up or swing door inside a climate controlled building. Our [storage size guide](/storage-size-guide) shows it next to every other size.
+
+How much can a 5x5 storage unit hold? About 200 cubic feet, which works out to 20 to 25 medium boxes, or a few boxes plus a small dresser, a chair and seasonal gear if you stack to the ceiling.
+
+Can a queen mattress fit in a 5x5 storage unit? Yes, if you stand it on its side against the back wall. A queen is 60 inches wide, so it fits the 5 foot depth exactly, but it takes up most of one wall.
+
+Can you store two bikes in a 5x5 storage unit? Yes. Two adult bikes fit side by side with the handlebars turned, leaving space for a few boxes or a rack above them.
+
+Should I compare a 5x5 with other small units first? Yes. See our [5x5 vs 5x10 vs 5x15 comparison](/blog/small-storage-units-5x5-vs-5x10-vs-5x15-compared) or use the [storage unit size calculator](/storage-unit-size-calculator) to check your list.

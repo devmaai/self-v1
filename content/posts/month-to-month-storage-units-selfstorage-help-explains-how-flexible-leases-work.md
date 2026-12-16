@@ -130,7 +130,7 @@ Tips to keep your costs steady:
 
 - Ask at move-in how often rent changes and how much notice you get.
 
-- Set up autopay to avoid late fees, which can run around 20% of monthly rent.
+- Set up autopay to avoid late fees, which can run around 20% of monthly rent. Units left unpaid long enough can end up at a [storage auction](/blog/how-to-buy-storage-units-at-auction-a-beginner-s-guide).
 
 - Downsize to a smaller unit once you clear items out.
 

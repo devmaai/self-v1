@@ -8,6 +8,7 @@ excerpt: "Introduction A storage unit in San Diego costs about $50 to $420 a mon
 coverImage: "/images/blog/self-storage-costs-in-san-diego-img-1.png"
 url: "/blog/self-storage-costs-san-diego/"
 published: true
+updated: "2026-12-16"
 ---
 
 **Introduction**
@@ -164,3 +165,11 @@ Do I need climate control in San Diego? Not always. It is worth it near the coas
 Do San Diego storage facilities offer military discounts? Many do. Ask about reduced rates or waived admin fees for active-duty service members and veterans when you book.
 
 How can I avoid overpaying for storage in San Diego? Right-size your unit, compare inland facilities, reserve online, book in winter, and confirm the rate after any promotion ends.
+
+Where can I compare storage units in San Diego right now? Our [San Diego storage page](/storage-search/california/san-diego) lists facilities with live unit sizes and move-in prices. You can also read our guides to [cheap storage units in San Diego](/blog/cheap-storage-units-in-san-diego-where-to-find-affordable-storage), [the most popular unit sizes in San Diego](/blog/the-most-popular-storage-unit-sizes-in-san-diego) and [climate controlled storage in San Diego](/blog/climate-controlled-storage-in-san-diego-selfstorage-help-s-guide-to-costs-and-how-to-choose).
+
+How much is a 5x10 storage unit in San Diego? A 5x10 usually costs $75 to $105 a month, plus $25 to $50 for climate control.
+
+How much is a 10x20 storage unit in San Diego? A 10x20 usually costs $230 to $330 a month, enough for a three to four bedroom home or a car.
+
+Can I rent a storage unit month to month in San Diego? Yes. Most San Diego facilities rent month to month. See how [month-to-month storage](/blog/month-to-month-storage-units-selfstorage-help-explains-how-flexible-leases-work) works.

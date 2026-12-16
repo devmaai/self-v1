@@ -154,7 +154,7 @@ Run through this list before you hand over the keys to your home.
 
 **Does the military pay for storage during a PCS?** Often, yes. If you ship household goods, you are entitled to 90 days of storage in transit, and non-temporary storage may be authorized for items you do not ship. Your transportation office confirms the details.
 
-**Can a storage facility auction my unit while I am deployed?** Not without a court order. The SCRA blocks a facility from enforcing a lien on your property during military service and for 90 days afterward unless a court approves it first.
+**Can a storage facility auction my unit while I am deployed?** Not without a court order. Here is [how storage auctions work](/blog/how-to-buy-storage-units-at-auction-a-beginner-s-guide). The SCRA blocks a facility from enforcing a lien on your property during military service and for 90 days afterward unless a court approves it first.
 
 **What size storage unit do I need for a deployment?** A 5x10 holds the contents of a barracks room or studio, and a 10x10 fits a one or two bedroom apartment. Families storing a full home usually need a 10x15 or 10x20.
 

@@ -7,6 +7,7 @@ date: "2026-10-05"
 excerpt: "Introduction A 10x10 storage unit gives you 100 square feet of floor space, enough to hold the furniture and boxes from a one to two bedroom home, and it i"
 url: "/blog/10x10-storage-unit/"
 published: true
+updated: "2026-12-16"
 ---
 
 **Introduction**
@@ -148,3 +149,13 @@ Is a 10x10 or a [10x15 storage unit](/blog/10x15-storage-unit-size-price-and-wha
 Does a 10x10 storage unit have drive-up access? Many do, though some facilities only offer this size as an indoor unit reached by hallway or elevator. Confirm access type before booking if you plan to load directly from a vehicle.
 
 Is climate control worth it for a 10x10 storage unit? It is worth the extra cost if you are storing wood furniture, electronics, documents, or anything else sensitive to heat and humidity, especially for more than a few months.
+
+How much does a 10x10 storage unit cost per month? Most renters pay $115 to $130 a month for a standard 10x10 and $145 to $205 with climate control. City prices vary, so check our guides for [New York](/blog/self-storage-costs-in-new-york), [San Diego](/blog/self-storage-costs-in-san-diego) and [Oklahoma City](/blog/self-storage-costs-in-oklahoma-city).
+
+What does a 10x10 storage unit look like? It is about the size of a small bedroom: 10 feet by 10 feet with an 8 to 10 foot ceiling, usually behind a roll-up door. Our [storage size guide](/storage-size-guide) shows it next to the other sizes.
+
+How many cubic feet is a 10x10 storage unit? About 800 cubic feet with an 8 foot ceiling and up to 1,000 cubic feet with a 10 foot ceiling.
+
+How much can a 10x10 storage unit hold? The contents of a one to two bedroom home: a queen or king bed, a sofa, a dining set, a dresser, major appliances and 20 to 30 boxes.
+
+What if a 10x10 is too small? Step up to a [10x15](/blog/10x15-storage-unit-size-price-and-what-fits-inside) or a [10x20](/blog/10x20-storage-unit-size-price-and-what-fits-inside), or run your list through the [storage unit size calculator](/storage-unit-size-calculator).

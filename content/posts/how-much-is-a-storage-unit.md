@@ -156,4 +156,4 @@ Can I negotiate a storage unit price? Sometimes. Ask about current promotions, l
 
 How can I avoid overpaying for storage? Right-size the unit, book online, rent in fall or winter, and confirm the after-promo rate before you sign.
 
-**Related guides:** [Storage unit size calculator](/storage-unit-size-calculator) · [Storage size guide](/storage-size-guide) · [Find storage near you](/find-storage)
+**Related guides:** [Storage unit size calculator](/storage-unit-size-calculator) · [Storage size guide](/storage-size-guide) · [Find storage near you](/find-storage) · [How storage auctions work](/blog/how-to-buy-storage-units-at-auction-a-beginner-s-guide)

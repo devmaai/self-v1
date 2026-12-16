@@ -7,6 +7,7 @@ date: "2026-10-12"
 excerpt: "A storage unit in New York City costs about $40 to $650 a month depending on size and borough, and most renters land in the $150 to $320 range for the most"
 url: "/blog/self-storage-costs-new-york/"
 published: true
+updated: "2026-12-16"
 ---
 
 A storage unit in [New York City](/storage-search/new-york/new-york-city) costs about $40 to $650 a month depending on size and borough, and most renters land in the $150 to $320 range for the most popular [10x10 unit](/blog/10x10-storage-unit-size-price-and-what-fits-inside). [Manhattan](/storage-search/new-york/manhattan) runs well above that, often $225 to $500 or more for the same size, while [the Bronx](/storage-search/new-york/bronx), [Queens](/storage-search/new-york/queens), and [Staten Island](/storage-search/new-york/staten-island) regularly undercut it. This guide breaks down current New York City storage prices by size, what pushes them up or down, how the city's borough divide and moving-day rushes change the math, and where you are likely to find the best rate.
@@ -133,3 +134,11 @@ Does moving season affect storage prices in New York City? Yes. Demand and price
 Is self storage taxable in New York City? Usually not. New York treats a self-serve unit rental as a lease of real property rather than a taxable storage service, so most month-to-month units are not subject to sales tax, though full-service storage can be taxed differently.
 
 How can I avoid overpaying for storage in New York City? Right-size your unit, check prices outside Manhattan, reserve online, and avoid booking during the June 1 or Labor Day moving rush if your schedule allows it.
+
+Where can I compare storage units in New York City right now? Our [New York City storage page](/storage-search/new-york/new-york-city) lists facilities with live unit sizes and prices. For borough-level deals, read our guides to cheap storage in [Brooklyn](/blog/cheap-storage-units-in-brooklyn-where-to-find-affordable-storage), [Queens](/blog/cheap-storage-units-in-queens-where-to-find-affordable-storage) and [the Bronx](/blog/cheap-storage-units-in-the-bronx-where-to-find-affordable-storage).
+
+How much is a 5x5 storage unit in NYC? A 5x5 usually costs $40 to $120 a month, plus $20 to $40 for climate control.
+
+How much is a 5x10 storage unit in NYC? A 5x10 usually costs $70 to $190 a month, plus $25 to $55 for climate control. See the [5x10 storage unit guide](/blog/5x10-storage-unit-size-price-and-what-fits-inside) for what fits.
+
+Can I rent storage month to month in New York City? Yes. Most NYC facilities rent month to month. See how [month-to-month storage](/blog/month-to-month-storage-units-selfstorage-help-explains-how-flexible-leases-work) works before you sign.

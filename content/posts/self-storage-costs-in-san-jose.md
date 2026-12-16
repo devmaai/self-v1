@@ -8,6 +8,7 @@ excerpt: "Introduction A storage unit in San Jose costs about $55 to $500 a mont
 coverImage: "/images/blog/self-storage-costs-in-san-jose-img-1.png"
 url: "/blog/self-storage-costs-san-jose/"
 published: true
+updated: "2026-12-16"
 ---
 
 **Introduction**
@@ -165,3 +166,9 @@ Do I need climate control in San Jose? It is a smart choice for furniture, elect
 Is San Jose storage cheaper than San Francisco? Usually, yes. San Jose rates tend to run a bit lower than central San Francisco, though Downtown San Jose and the West Valley can come close.
 
 How can I avoid overpaying for storage in San Jose? Right-size your unit, compare facilities south and east of Downtown, reserve online, book in winter, and confirm the rate after any promotion ends.
+
+Where can I compare storage units in San Jose right now? Our [San Jose storage page](/storage-search/california/san-jose) lists facilities with live unit sizes and move-in prices. For the lowest rates, read our guide to [cheap storage units in San Jose](/blog/cheap-storage-units-in-san-jose-where-to-find-affordable-storage).
+
+How much is a 5x10 storage unit in San Jose? A 5x10 usually costs $85 to $135 a month, plus $20 to $45 for climate control. See the [5x10 storage unit guide](/blog/5x10-storage-unit-size-price-and-what-fits-inside) for what fits.
+
+Can I rent a storage unit month to month in San Jose? Yes. Most San Jose facilities rent month to month. See how [month-to-month storage](/blog/month-to-month-storage-units-selfstorage-help-explains-how-flexible-leases-work) works.
