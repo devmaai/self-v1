@@ -8,6 +8,7 @@ excerpt: "Introduction Cheap storage in Irvine starts at about $28 to $46 a mont
 coverImage: "/images/blog/cheap-storage-units-in-irvine-selfstorage-help-s-guide-to-affordable-storage-img-1.png"
 url: "/blog/cheap-storage-units-in-irvine/"
 published: true
+updated: "2026-12-16"
 ---
 
 **Introduction**
@@ -148,3 +149,5 @@ Know the rules on missed payments too. California's [Self-Service Storage Facili
 **Do Irvine storage facilities offer move-in specials?** Many do, especially online. Ask what the rate will be after the special ends so you can compare the true cost.
 
 Ready to compare? Browse live prices on the [SelfStorage.help Irvine storage page](<https://www.selfstorage.help/storage-search/california/irvine>) or explore more [California storage options](<https://www.selfstorage.help/storage-search/california>).
+
+**More storage guides for California:** [Cheap Storage Units in Los Angeles](/blog/cheap-storage-units-in-los-angeles-where-to-find-affordable-storage) · [The Most Popular Storage Unit Sizes in Los Angeles](/blog/the-most-popular-storage-unit-sizes-in-los-angeles) · [Cheap Storage Units in San Diego](/blog/cheap-storage-units-in-san-diego-where-to-find-affordable-storage) · [Self Storage Costs in San Diego](/blog/self-storage-costs-in-san-diego) · [The Most Popular Storage Unit Sizes in San Diego](/blog/the-most-popular-storage-unit-sizes-in-san-diego) · [Climate Controlled Storage in San Diego](/blog/climate-controlled-storage-in-san-diego-selfstorage-help-s-guide-to-costs-and-how-to-choose) · [Cheap Storage Units in San Jose](/blog/cheap-storage-units-in-san-jose-where-to-find-affordable-storage) · [Self Storage Costs in San Jose](/blog/self-storage-costs-in-san-jose) · [Cheap Storage Units in Oakland](/blog/cheap-storage-units-in-oakland-where-to-find-affordable-storage) · [Self Storage Costs in Oakland](/blog/self-storage-costs-in-oakland) · [Cheap Storage Units in Stockton](/blog/cheap-storage-units-in-stockton-where-to-find-affordable-storage) · [Cheap Storage Units in Sacramento](/blog/cheap-storage-units-in-sacramento-where-to-find-affordable-storage) · [Cheap Storage Units in Fresno](/blog/cheap-storage-units-in-fresno-where-to-find-affordable-storage)

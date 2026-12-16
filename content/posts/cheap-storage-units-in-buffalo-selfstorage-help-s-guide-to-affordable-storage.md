@@ -8,6 +8,7 @@ excerpt: "Introduction SelfStorage.help's Buffalo listings show 40 storage facil
 coverImage: "/images/blog/cheap-storage-units-in-buffalo-selfstorage-help-s-guide-to-affordable-storage-img-1.png"
 url: "/blog/cheap-storage-units-buffalo/"
 published: true
+updated: "2026-12-16"
 ---
 
 **Introduction**
@@ -173,3 +174,5 @@ For more detail, see our [security checklist for storage units](<https://www.sel
 **What size storage unit do college students in Buffalo need?** Most students need a 5x5 or 5x10 for summer, which holds a dorm room or small apartment's worth of boxes and furniture.
 
 **When is storage cheapest in Buffalo?** Storage is usually cheapest from fall through winter, when fewer people move and facilities offer stronger online specials.
+
+**More storage guides for New York:** [Self Storage Costs in New York](/blog/self-storage-costs-in-new-york) · [Cheap Storage Units in Brooklyn](/blog/cheap-storage-units-in-brooklyn-where-to-find-affordable-storage) · [Cheap Storage Units in Queens](/blog/cheap-storage-units-in-queens-where-to-find-affordable-storage) · [Cheap Storage Units in the Bronx](/blog/cheap-storage-units-in-the-bronx-where-to-find-affordable-storage)

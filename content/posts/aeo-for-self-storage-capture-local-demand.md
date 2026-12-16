@@ -66,3 +66,7 @@ Our team specializes in helping self-storage operators implement AEO strategies 
 - [independent facility owners](https://www.selfstorage.help/who-we-serve/independent-facility-owners)
 
 ![Customer using voice search on smartphone to find local self-storage options while standing outside a secure facility with visible unit doors and security gate](https://bpolvxmhhzwawzjwvhjr.supabase.co/storage/v1/object/public/blog-images/1e16e0d9ea47/2026/08/ac1d3004c4574129ac7a76b2ce4ee10b.png?)
+
+**More guides for storage owners:** [Self Storage Business Insurance](/blog/self-storage-business-insurance) · [Is a Self Storage Unit Business Right for You? 2026 Profitability Guide](/blog/is-a-self-storage-unit-business-right-for-you-2026-profitability-guide)
+
+**Grow your facility:** [Local SEO and AEO for storage facilities](/agency) · [List your facility](/list-your-facility)

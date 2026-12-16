@@ -8,6 +8,7 @@ excerpt: "Introduction SelfStorage.help's size guide shows that most people need
 coverImage: "/images/blog/what-size-storage-unit-do-i-need-selfstorage-help-s-room-by-room-guide-img-1.png"
 url: "/blog/what-size-storage-unit-do-i-need/"
 published: true
+updated: "2026-12-16"
 ---
 
 **Introduction**
@@ -142,3 +143,5 @@ When you are ready, [search storage units near you on SelfStorage.help](<https:/
 **Can a car fit in a storage unit?** Yes. A sedan or compact car needs at least a 10x15 to 10x20, and larger vehicles need a 10x20 or more.
 
 **How tall are storage units?** Most storage units are about 8 feet tall, so you can stack boxes and use the full height of the space.
+
+**More decluttering and organizing guides:** [5 Decluttering Tips for Your Garage](/blog/5-decluttering-tips-for-your-garage) · [7 Decluttering Tips for Your Kitchen](/blog/7-decluttering-tips-for-your-kitchen)

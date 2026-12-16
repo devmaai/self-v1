@@ -142,3 +142,5 @@ How much is a 5x5 storage unit in NYC? A 5x5 usually costs $40 to $120 a month, 
 How much is a 5x10 storage unit in NYC? A 5x10 usually costs $70 to $190 a month, plus $25 to $55 for climate control. See the [5x10 storage unit guide](/blog/5x10-storage-unit-size-price-and-what-fits-inside) for what fits.
 
 Can I rent storage month to month in New York City? Yes. Most NYC facilities rent month to month. See how [month-to-month storage](/blog/month-to-month-storage-units-selfstorage-help-explains-how-flexible-leases-work) works before you sign.
+
+**More storage guides for New York:** [Cheap Storage Units in Buffalo](/blog/cheap-storage-units-in-buffalo-selfstorage-help-s-guide-to-affordable-storage) · [Cheap Storage Units in Rochester, NY](/blog/cheap-storage-units-in-rochester-ny-selfstorage-help-s-guide-to-affordable-storage)

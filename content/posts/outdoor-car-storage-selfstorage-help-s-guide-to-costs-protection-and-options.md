@@ -8,6 +8,7 @@ excerpt: "Introduction SelfStorage.help's vehicle storage price data puts outdoo
 coverImage: "/images/blog/outdoor-car-storage-selfstorage-help-s-guide-to-costs-protection-and-options-img-1.png"
 url: "/blog/outdoor-car-storage/"
 published: true
+updated: "2026-12-16"
 ---
 
 **Introduction**
@@ -150,3 +151,5 @@ The cheapest outdoor car storage is usually at suburban facilities a short drive
 **How do I winterize a car for outdoor storage?** Wash off road salt, fill the tank with stabilized fuel, connect a trickle charger or disconnect the battery, check the antifreeze and use a snow-rated cover.
 
 **Should I start a stored car every week?** Short idling can leave condensation in the engine and exhaust. A trickle charger keeps the battery healthy, and a proper drive every few weeks does more good than idling in place.
+
+**More vehicle storage guides:** [Indoor Boat Storage](/blog/indoor-boat-storage-costs-options-and-how-to-choose)

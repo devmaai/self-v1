@@ -8,6 +8,7 @@ excerpt: "Introduction Yes, there are storage units with month-to-month leases a
 coverImage: "/images/blog/month-to-month-storage-units-selfstorage-help-explains-how-flexible-leases-work-img-1.png"
 url: "/blog/month-to-month-storage-units/"
 published: true
+updated: "2026-12-16"
 ---
 
 **Introduction**
@@ -157,3 +158,5 @@ Tips to keep your costs steady:
 **Do month-to-month storage units cost more?** Usually not. Most facilities charge the same monthly rate, though prepaying or a rate lock can lower your total if you stay longer.
 
 **How much does it cost to rent a storage unit for a month?** Based on SelfStorage.help's typical ranges, one month costs about $35 to $55 for a 5x5 and $110 to $160 for a 10x10, plus a one-time admin fee.
+
+**More renter guides:** [Can You Live in a Storage Unit? Is It Legal?](/blog/can-you-live-in-a-storage-unit) · [Secure Storage Units](/blog/secure-storage-units-selfstorage-help-s-security-checklist-before-you-rent)

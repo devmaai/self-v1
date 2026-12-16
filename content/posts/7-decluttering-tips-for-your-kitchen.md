@@ -8,6 +8,7 @@ excerpt: "Introduction The fastest way to declutter a kitchen is to clear every 
 coverImage: "/images/blog/7-decluttering-tips-for-your-kitchen-img-1.png"
 url: "/blog/kitchen-decluttering-tips/."
 published: true
+updated: "2026-12-16"
 ---
 
 **Introduction**
@@ -93,3 +94,5 @@ Be extra strict with duplicates and gadgets, use vertical space and drawer divid
 If you have not used an item in the past year, and it is not a genuine seasonal piece, it is a strong candidate to donate or toss.
 
 **Related guides:** [Storage unit size calculator](/storage-unit-size-calculator) · [Storage size guide](/storage-size-guide) · [Find storage near you](/find-storage) · [Climate controlled storage](/climate-controlled-storage)
+
+**More decluttering and organizing guides:** [5 Decluttering Tips for Your Garage](/blog/5-decluttering-tips-for-your-garage) · [How to Pack and Organize a Storage Unit](/blog/how-to-pack-and-organize-a-storage-unit-a-step-by-step-guide) · [What Size Storage Unit Do I Need? SelfStorage.help's Room-by-Room Guide](/blog/what-size-storage-unit-do-i-need-selfstorage-help-s-room-by-room-guide)

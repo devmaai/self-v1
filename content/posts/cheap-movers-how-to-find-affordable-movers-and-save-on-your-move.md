@@ -8,6 +8,7 @@ excerpt: "Introduction The cheapest way to hire movers is usually a labor only c
 coverImage: "/images/blog/cheap-movers-how-to-find-affordable-movers-and-save-on-your-move-img-1.png"
 url: "/blog/cheap-movers/"
 published: true
+updated: "2026-12-16"
 ---
 
 **Introduction**
@@ -179,3 +180,5 @@ To choose the right mover for your location:
 **Should I tip cheap movers?** Tipping is optional. A common guideline is $4 to $5 per mover per hour, or about $20 to $50 per mover for a typical job.
 
 **Can a storage unit make my move cheaper?** Yes. Short-term storage lets you move on cheaper dates, bridge a gap between homes and avoid paying for extra truck days.
+
+**More moving guides:** [Commercial Movers](/blog/commercial-movers-how-to-plan-and-budget-a-business-move)

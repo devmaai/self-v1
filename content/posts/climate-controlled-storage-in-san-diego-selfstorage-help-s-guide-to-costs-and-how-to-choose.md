@@ -8,6 +8,7 @@ excerpt: "Introduction SelfStorage.help lists 12 climate controlled facilities i
 coverImage: "/images/blog/climate-controlled-storage-in-san-diego-selfstorage-help-s-guide-to-costs-and-how-to-choose-img-1.png"
 url: "/blog/climate-controlled-storage-san-diego/"
 published: true
+updated: "2026-12-16"
 ---
 
 **Introduction**
@@ -149,3 +150,5 @@ Several well-known brands offer climate controlled units around San Diego, inclu
 **What can I store in a non climate controlled storage unit?** Tools, metal shelving, bikes, garden equipment, patio furniture, sporting gear and sealed plastic bins of everyday items are all fine in a standard unit.
 
 **Do climate controlled storage units have outlets?** Some do, but most climate controlled units do not include a power outlet. Ask the facility directly if you need one for a battery tender or lighting.
+
+**More storage guides for California:** [Cheap Storage Units in Los Angeles](/blog/cheap-storage-units-in-los-angeles-where-to-find-affordable-storage) · [The Most Popular Storage Unit Sizes in Los Angeles](/blog/the-most-popular-storage-unit-sizes-in-los-angeles) · [Cheap Storage Units in San Jose](/blog/cheap-storage-units-in-san-jose-where-to-find-affordable-storage) · [Self Storage Costs in San Jose](/blog/self-storage-costs-in-san-jose) · [Cheap Storage Units in Oakland](/blog/cheap-storage-units-in-oakland-where-to-find-affordable-storage) · [Self Storage Costs in Oakland](/blog/self-storage-costs-in-oakland) · [Cheap Storage Units in Stockton](/blog/cheap-storage-units-in-stockton-where-to-find-affordable-storage) · [Cheap Storage Units in Sacramento](/blog/cheap-storage-units-in-sacramento-where-to-find-affordable-storage) · [Cheap Storage Units in Fresno](/blog/cheap-storage-units-in-fresno-where-to-find-affordable-storage) · [Cheap Storage Units in Anaheim](/blog/cheap-storage-units-in-anaheim-where-to-find-affordable-storage) · [Cheap Storage Units in Irvine](/blog/cheap-storage-units-in-irvine-selfstorage-help-s-guide-to-affordable-storage)

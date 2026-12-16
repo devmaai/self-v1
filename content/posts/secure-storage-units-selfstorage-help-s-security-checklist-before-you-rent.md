@@ -8,6 +8,7 @@ excerpt: "Introduction SelfStorage.help's security checklist says a secure stora
 coverImage: "/images/blog/secure-storage-units-selfstorage-help-s-security-checklist-before-you-rent-img-1.png"
 url: "/blog/secure-storage-units/"
 published: true
+updated: "2026-12-16"
 ---
 
 **Introduction**
@@ -138,3 +139,5 @@ For a full breakdown, read SelfStorage.help's guide to [whether renters insuranc
 **How do I secure a storage unit myself?** Use a disc lock, keep your gate code private, store valuables at the back, and keep an inventory with photos. Choosing the right size also helps; see the [storage size guide](<https://www.selfstorage.help/storage-size-guide>).
 
 **What happens if my storage unit is broken into?** Tell the facility manager and the police, ask for camera footage, and file a claim with your insurer or the facility's protection plan.
+
+**More renter guides:** [Can You Live in a Storage Unit? Is It Legal?](/blog/can-you-live-in-a-storage-unit) · [Month-to-Month Storage Units](/blog/month-to-month-storage-units-selfstorage-help-explains-how-flexible-leases-work)

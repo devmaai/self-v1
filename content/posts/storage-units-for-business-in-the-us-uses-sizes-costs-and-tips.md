@@ -233,3 +233,5 @@ Is a business storage unit tax deductible? A unit used only for business is gene
 Is self storage cheaper than a warehouse? For small amounts of stock, self storage is usually cheaper and much more flexible because you rent month to month with no setup costs. A warehouse becomes better value when you need dock access, forklifts, or several thousand square feet.
 
 Can I rent a storage unit in my business name? Yes, most facilities let you rent in a business name. You may need to show your business details and an ID for the person signing the agreement.
+
+**More business storage guides:** [Inventory Storage for Small Businesses](/blog/inventory-storage-for-small-businesses-selfstorage-help-s-guide-to-sizes-costs-and-access) · [Contractor Storage Units](/blog/contractor-storage-units-costs-sizes-and-how-to-choose) · [Storage Units With Electricity](/blog/storage-units-with-electricity-selfstorage-help-s-guide-to-where-to-find-them-and-costs) · [Document Storage Units](/blog/document-storage-units-how-to-store-paperwork-and-records-safely)

@@ -8,6 +8,7 @@ excerpt: "Introduction Small storage units usually mean 5x5, 5x10 and 5x15 space
 coverImage: "/images/blog/small-storage-units-5x5-vs-5x10-vs-5x15-compared-img-1.png"
 url: "/blog/small-storage-units/"
 published: true
+updated: "2026-12-16"
 ---
 
 **Introduction**
@@ -156,3 +157,5 @@ Are small storage units more expensive per square foot? Yes, in most cases. Smal
 Can I store a motorcycle in a small storage unit? Many motorcycles fit in a 5x10 or 5x15 drive-up unit. Check the facility rules, since some require the tank to be nearly empty and the battery disconnected.
 
 How far ahead should I reserve a small storage unit? Reserve one to two weeks ahead in spring and summer, and earlier near college move-out dates, when small units fill fast.
+
+**More unit size guides:** [What Size Storage Unit Do I Need? SelfStorage.help's Room-by-Room Guide](/blog/what-size-storage-unit-do-i-need-selfstorage-help-s-room-by-room-guide) · [10x10 Storage Unit](/blog/10x10-storage-unit-size-price-and-what-fits-inside)

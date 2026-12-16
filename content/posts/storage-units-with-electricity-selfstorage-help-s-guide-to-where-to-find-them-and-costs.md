@@ -8,6 +8,7 @@ excerpt: "Introduction Yes, there are storage units with electricity, but they a
 coverImage: "/images/blog/storage-units-with-electricity-selfstorage-help-s-guide-to-where-to-find-them-and-costs-img-1.png"
 url: "/blog/storage-units-with-electricity/"
 published: true
+updated: "2026-12-16"
 ---
 
 **Introduction**
@@ -179,3 +180,5 @@ For a wider look at business options, read our [storage units for business guide
 **Can I add my own outlet to a storage unit?** No. Never wire an outlet or run a cord from another unit. Ask the facility for a powered unit instead.
 
 **Do climate controlled storage units have electricity?** The building has power for heating and cooling, but the unit itself usually has no outlet unless the facility lists it as a powered unit.
+
+**More business storage guides:** [Inventory Storage for Small Businesses](/blog/inventory-storage-for-small-businesses-selfstorage-help-s-guide-to-sizes-costs-and-access) · [Document Storage Units](/blog/document-storage-units-how-to-store-paperwork-and-records-safely)

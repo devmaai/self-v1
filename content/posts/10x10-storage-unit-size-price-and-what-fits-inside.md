@@ -159,3 +159,5 @@ How many cubic feet is a 10x10 storage unit? About 800 cubic feet with an 8 foot
 How much can a 10x10 storage unit hold? The contents of a one to two bedroom home: a queen or king bed, a sofa, a dining set, a dresser, major appliances and 20 to 30 boxes.
 
 What if a 10x10 is too small? Step up to a [10x15](/blog/10x15-storage-unit-size-price-and-what-fits-inside) or a [10x20](/blog/10x20-storage-unit-size-price-and-what-fits-inside), or run your list through the [storage unit size calculator](/storage-unit-size-calculator).
+
+**More unit size guides:** [What Size Storage Unit Do I Need? SelfStorage.help's Room-by-Room Guide](/blog/what-size-storage-unit-do-i-need-selfstorage-help-s-room-by-room-guide) · [Small Storage Units](/blog/small-storage-units-5x5-vs-5x10-vs-5x15-compared) · [Large Storage Units](/blog/large-storage-units-10x20-vs-10x25-vs-10x30-compared)

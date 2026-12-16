@@ -13,6 +13,7 @@ coverImage: "/images/blog/renters-insurance-storage-unit-hero.png"
 author: "SelfStorage.help Editorial"
 published: true
 category: facility
+updated: "2026-12-16"
 ---
 
 Yes, in most cases your renters insurance covers belongings in a self storage unit through what is called **off-premises coverage.** The catch is that this coverage is capped, usually at about 10% of your personal property limit, and it only pays out for the same events your policy already covers, such as theft, fire, and certain water damage. Here is exactly what is protected, what is left out, and when to add more coverage.
@@ -107,3 +108,5 @@ No. Standard policies exclude flooding, so you would need separate flood coverag
 Storing items does not raise your rate on its own. Adding a rider for high-value pieces can add a small amount to your premium.
 
 **Related guides:** [Storage unit size calculator](/storage-unit-size-calculator) · [Storage size guide](/storage-size-guide) · [Find storage near you](/find-storage) · [Climate controlled storage](/climate-controlled-storage)
+
+**More renter guides:** [Can You Live in a Storage Unit? Is It Legal?](/blog/can-you-live-in-a-storage-unit) · [Secure Storage Units](/blog/secure-storage-units-selfstorage-help-s-security-checklist-before-you-rent) · [Month-to-Month Storage Units](/blog/month-to-month-storage-units-selfstorage-help-explains-how-flexible-leases-work) · [How Much Is a Storage Unit?](/blog/how-much-is-a-storage-unit)

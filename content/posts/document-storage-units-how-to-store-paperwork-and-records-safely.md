@@ -8,6 +8,7 @@ excerpt: "Introduction A small storage unit is one of the most affordable ways t
 coverImage: "/images/blog/document-storage-units-how-to-store-paperwork-and-records-safely-img-1.png"
 url: "/blog/document-storage-units/"
 published: true
+updated: "2026-12-16"
 ---
 
 **Introduction**
@@ -166,3 +167,5 @@ What is the best way to store paper documents long term? Use plastic bins or stu
 Should I store original birth certificates or passports in a storage unit? It is better to keep these in a fireproof safe at home or a bank safe deposit box, so you can reach them quickly when you need them.
 
 How long should a business keep records? Many tax records should be kept for at least 3 years, employment tax records for at least 4 years, and some records for 7 years or longer. Confirm the right timeline with your accountant.
+
+**More business storage guides:** [Storage Units for Business in the US](/blog/storage-units-for-business-in-the-us-uses-sizes-costs-and-tips) · [Inventory Storage for Small Businesses](/blog/inventory-storage-for-small-businesses-selfstorage-help-s-guide-to-sizes-costs-and-access) · [Contractor Storage Units](/blog/contractor-storage-units-costs-sizes-and-how-to-choose) · [Storage Units With Electricity](/blog/storage-units-with-electricity-selfstorage-help-s-guide-to-where-to-find-them-and-costs)

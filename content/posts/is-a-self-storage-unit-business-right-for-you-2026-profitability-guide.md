@@ -5,6 +5,7 @@ excerpt: 'Evaluate whether a self storage unit business fits your investment goa
 coverImage: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiopMq_Fm8fqxgWEM4_gCDJx2o9Rt3mJa3TBIy6kQECaZwE9dM1OBEDEn9&s=10
 published: true
 category: facility
+updated: "2026-12-16"
 ---
 TLDR
 
@@ -69,3 +70,7 @@ Ready to evaluate a specific self storage opportunity or market? Our team provid
 ![Well-maintained self storage facility with modern unit doors, paved driveway, and clear facility signage under clear daylight sky](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiopMq_Fm8fqxgWEM4_gCDJx2o9Rt3mJa3TBIy6kQECaZwE9dM1OBEDEn9&s=10)
 
 **Related guides:** [Storage unit size calculator](/storage-unit-size-calculator) · [Storage size guide](/storage-size-guide)
+
+**More guides for storage owners:** [AEO for Self-Storage](/blog/aeo-for-self-storage-capture-local-demand) · [Self Storage Business Insurance](/blog/self-storage-business-insurance)
+
+**Grow your facility:** [Local SEO and AEO for storage facilities](/agency) · [List your facility](/list-your-facility)

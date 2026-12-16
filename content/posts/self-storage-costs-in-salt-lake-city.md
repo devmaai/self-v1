@@ -7,6 +7,7 @@ date: "2026-10-11"
 excerpt: "A storage unit in Salt Lake City costs about $35 to $420 a month depending on size and location, and most renters land in the $90 to $210 range for the mos"
 url: "/blog/self-storage-costs-salt-lake-city/"
 published: true
+updated: "2026-12-16"
 ---
 
 A storage unit in [Salt Lake City](/storage-search/utah/salt-lake-city) costs about $35 to $420 a month depending on size and location, and most renters land in the $90 to $210 range for the most popular [10x10 unit](/blog/10x10-storage-unit-size-price-and-what-fits-inside). Prices swing more here than in most cities because of the gap between the Avenues and downtown on one end and [West Valley City](/storage-search/utah/west-valley-city), [West Jordan](/storage-search/utah/west-jordan), and Magna on the other. This guide breaks down current Salt Lake City storage prices by size, what pushes them up or down, how the valley's dry winters and ski season change the math, and where you are likely to find the best rate.
@@ -136,3 +137,5 @@ Does ski season affect storage prices in Salt Lake City? Yes. Demand rises each 
 Do I need a bigger unit to store an RV or boat in Salt Lake City? Most RVs and boats need a 10x20 or larger drive-up unit. Check the vehicle storage guide to match your vehicle to a size.
 
 How can I avoid overpaying for storage in Salt Lake City? Right-size your unit, check prices on the west side before booking downtown, reserve online, and book in winter if your schedule allows it.
+
+**More storage guides for Utah:** [Cheap Storage Units in Provo](/blog/cheap-storage-units-in-provo-selfstorage-help-s-guide-to-affordable-storage)

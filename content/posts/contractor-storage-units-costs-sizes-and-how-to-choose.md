@@ -8,6 +8,7 @@ excerpt: "Introduction SelfStorage.help's business storage listings show that a 
 coverImage: "/images/blog/contractor-storage-units-costs-sizes-and-how-to-choose-img-1.png"
 url: "/blog/contractor-storage-units/"
 published: true
+updated: "2026-12-16"
 ---
 
 **Introduction**
@@ -188,3 +189,5 @@ If you are relocating your shop or office as well, our guide to [commercial move
 **Do I need climate controlled storage for tools?** Standard units are fine for most metal tools. Climate control helps if you store electronics, batteries, adhesives, paint or paperwork that react to heat, cold or humidity.
 
 **How do I find contractor storage near me?** Start with facilities close to your job sites and supply houses, then compare drive-up units and access hours. You can browse options on SelfStorage.help's [business storage cities page](<https://www.selfstorage.help/business-storage/cities>).
+
+**More business storage guides:** [Inventory Storage for Small Businesses](/blog/inventory-storage-for-small-businesses-selfstorage-help-s-guide-to-sizes-costs-and-access) · [Storage Units With Electricity](/blog/storage-units-with-electricity-selfstorage-help-s-guide-to-where-to-find-them-and-costs) · [Document Storage Units](/blog/document-storage-units-how-to-store-paperwork-and-records-safely)
