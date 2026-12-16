@@ -1,13 +1,14 @@
 ---
 title: "Short-Term Storage: Options, Costs, and How It Works"
 slug: "short-term-storage-options-costs-and-how-it-works"
-titleTag: "Short-Term Storage: Costs, Options, and Tips (2026)"
-metaDescription: "Need storage for a few weeks or months? See how short-term storage works in 2026, what it costs, your best options, and how to avoid paying for extra time."
 date: "2026-10-18"
 excerpt: "Introduction Short-term storage usually means renting a self storage unit month to month for anywhere from a few weeks to about six months, and most people"
 coverImage: "/images/blog/short-term-storage-options-costs-and-how-it-works-img-1.png"
 url: "/blog/short-term-storage/"
 published: true
+titleTag: "Short-Term Storage: Prices and Options (2026)"
+metaDescription: "Storing for a few weeks or months? Compare short-term storage options, see 2026 monthly prices, and learn how to avoid paying for time you don't use."
+updated: "2026-12-16"
 ---
 
 **Introduction**
