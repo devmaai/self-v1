@@ -7,7 +7,7 @@ date: "2026-10-25"
 excerpt: "Introduction A storage unit in Springfield, Missouri costs about $35 to $260 a month depending on size, and the popular 10x10 unit typically runs $75 to $1"
 coverImage: "/images/blog/old-self-storage-costs-in-springfield-mo-img-1.png"
 url: "/blog/self-storage-costs-springfield-mo/"
-published: true
+published: false
 ---
 
 **Introduction**

@@ -7,7 +7,7 @@ date: "2026-10-21"
 excerpt: "Introduction A storage unit in Los Angeles costs about $55 to $520 a month depending on size and neighborhood, and the most popular 10x10 unit typically ru"
 coverImage: "/images/blog/old-self-storage-costs-in-los-angeles-img-1.png"
 url: "/blog/self-storage-costs-los-angeles/"
-published: true
+published: false
 ---
 
 **Introduction**

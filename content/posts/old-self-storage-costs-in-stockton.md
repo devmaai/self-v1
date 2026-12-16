@@ -7,7 +7,7 @@ date: "2026-10-23"
 excerpt: "Introduction A storage unit in Stockton, California costs about $40 to $360 a month depending on size, and the popular 10x10 unit typically runs $90 to $14"
 coverImage: "/images/blog/old-self-storage-costs-in-stockton-img-1.png"
 url: "/blog/self-storage-costs-stockton/"
-published: true
+published: false
 ---
 
 **Introduction**

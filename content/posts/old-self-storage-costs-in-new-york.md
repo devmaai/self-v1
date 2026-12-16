@@ -6,7 +6,7 @@ metaDescription: "See what a storage unit costs in New York City in 2026, with a
 date: "2026-10-12"
 excerpt: "A storage unit in New York City costs about $40 to $650 a month depending on size and borough, and most renters land in the $150 to $320 range for the most"
 url: "/blog/self-storage-costs-new-york/"
-published: true
+published: false
 ---
 
 A storage unit in [New York City](/storage-search/new-york/new-york-city) costs about $40 to $650 a month depending on size and borough, and most renters land in the $150 to $320 range for the most popular [10x10 unit](/blog/10x10-storage-unit-size-price-and-what-fits-inside). [Manhattan](/storage-search/new-york/manhattan) runs well above that, often $225 to $500 or more for the same size, while [the Bronx](/storage-search/new-york/bronx), [Queens](/storage-search/new-york/queens), and [Staten Island](/storage-search/new-york/staten-island) regularly undercut it. This guide breaks down current New York City storage prices by size, what pushes them up or down, how the city's borough divide and moving-day rushes change the math, and where you are likely to find the best rate.
