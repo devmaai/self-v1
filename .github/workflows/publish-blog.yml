@@ -1,12 +1,11 @@
-name: Publish blog post
+name: Publish blog post (test)
 
 # Publishes one finished post a day from the Blogs tab of the tracker (Status "Ready").
 # GitHub often starts scheduled runs hours late, so this asks for a run every hour.
 # scripts/publish-blog.mjs starts at 8 AM South Africa time and stops after one post a day.
 on:
-  schedule:
-    - cron: "17 * * * *"
-  workflow_dispatch:
+  push:
+    branches: [claude/blog-publisher-test]
 
 permissions:
   contents: write
@@ -29,7 +28,7 @@ jobs:
           node-version: 20
       - name: Write the next post
         id: post
-        run: node scripts/publish-blog.mjs
+        run: node scripts/publish-blog.mjs --test
       - name: Commit and push
         if: steps.post.outputs.slug != ''
         env:
@@ -43,19 +42,6 @@ jobs:
             git push && exit 0
             git pull --rebase
           done
-          exit 1
-      - name: Check that the post is live
-        if: steps.post.outputs.slug != ''
-        env:
-          URL: https://www.selfstorage.help/blog/${{ steps.post.outputs.slug }}
-        run: |
-          for try in $(seq 1 20); do
-            sleep 30
-            code=$(curl -s -o /dev/null -w '%{http_code}' -L "$URL")
-            echo "$URL answered $code"
-            [ "$code" = 200 ] && exit 0
-          done
-          echo "::error title=Post is not live::$URL still does not load 10 minutes after publishing."
           exit 1
       - name: Report posts that were held back
         if: steps.post.outputs.held == 'true'
