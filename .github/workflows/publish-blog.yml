@@ -1,0 +1,62 @@
+name: Publish blog post
+
+# Publishes one finished post a day from the Blogs tab of the tracker (Status "Ready").
+# GitHub often starts scheduled runs hours late, so this asks for a run every hour.
+# scripts/publish-blog.mjs starts at 8 AM South Africa time and stops after one post a day.
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-blog
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # the daily limit is read from git history
+          filter: blob:none
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Write the next post
+        id: post
+        run: node scripts/publish-blog.mjs
+      - name: Commit and push
+        if: steps.post.outputs.slug != ''
+        env:
+          SLUG: ${{ steps.post.outputs.slug }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/posts public/images/blog
+          git commit -m "Publish blog: content/posts/$SLUG.md"
+          for try in 1 2 3; do
+            git push && exit 0
+            git pull --rebase
+          done
+          exit 1
+      - name: Check that the post is live
+        if: steps.post.outputs.slug != ''
+        env:
+          URL: https://www.selfstorage.help/blog/${{ steps.post.outputs.slug }}
+        run: |
+          for try in $(seq 1 20); do
+            sleep 30
+            code=$(curl -s -o /dev/null -w '%{http_code}' -L "$URL")
+            echo "$URL answered $code"
+            [ "$code" = 200 ] && exit 0
+          done
+          echo "::error title=Post is not live::$URL still does not load 10 minutes after publishing."
+          exit 1
+      - name: Report posts that were held back
+        if: steps.post.outputs.held == 'true'
+        run: exit 1
