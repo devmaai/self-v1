@@ -10,6 +10,7 @@ import { US_STATE_NAMES } from "@/lib/usStates";
 import { STATE_PAGE_SLUGS } from "@/lib/storageSearchLookup";
 import { getCitySeoContent, fillPricePlaceholder, type CitySeoBlock } from "@/lib/citySeoContent";
 import { getStorageRows, priceNumber } from "@/lib/liveStorageData";
+import { findOwnerListing } from "@/lib/ownerListings";
 import { breadcrumbListSchema } from "@/lib/schema";
 import { CITY_IMAGES } from "@/lib/cityImages";
 import type React from "react";
@@ -83,6 +84,9 @@ type Facility = {
   streetAddress: string;
   postalCode: string;
   facilityUrl: string;
+  website?: string;
+  phone?: string;
+  accessHours?: string;
 };
 
 // Maps the sheet's free-text amenities to the filter keys used on the page.
@@ -201,6 +205,15 @@ async function getFacilities(citySlug: string, city: string, state: string): Pro
     });
   }
   for (const facility of grouped.values()) {
+    const ownerListing = findOwnerListing(facility.name, facility.postalCode);
+    if (ownerListing?.website) {
+      facility.units = ownerListing.units.map((unit) => ({ ...unit, features: unit.features ?? [] }));
+      facility.website = ownerListing.website;
+      facility.facilityUrl = ownerListing.website;
+      facility.phone = ownerListing.phone;
+      facility.accessHours = ownerListing.accessHours;
+      continue;
+    }
     facility.units.sort((first, second) => priceNumber(first.price) - priceNumber(second.price));
   }
 
@@ -264,6 +277,7 @@ export default async function LiveCityStoragePage({ params }: { params: Promise<
 
   const lowestPrice = facilities
     .flatMap((facility) => facility.units.map((unit) => priceNumber(unit.price)))
+    .filter((value) => Number.isFinite(value) && value > 0)
     .reduce((lowest, value) => Math.min(lowest, value), Number.POSITIVE_INFINITY);
   const closest = facilities[0];
   const fromPrice = Number.isFinite(lowestPrice) ? `$${lowestPrice}` : "our listed rates";

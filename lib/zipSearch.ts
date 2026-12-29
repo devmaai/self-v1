@@ -1,6 +1,6 @@
 import type { CityStorageFacility } from "@/components/sections/CityStorageResults";
 import { getStorageRows, priceNumber, type SheetRow } from "@/lib/liveStorageData";
-import { OWNER_LISTINGS } from "@/lib/ownerListings";
+import { OWNER_LISTINGS, withOwnerListings } from "@/lib/ownerListings";
 import { cityPageHref } from "@/lib/storageSearchLookup";
 import { US_STATE_NAMES } from "@/lib/usStates";
 import { normalizeZip } from "@/lib/zipCodes";
@@ -105,7 +105,7 @@ let facilitiesCache: { rows: SheetRow[]; facilities: CityStorageFacility[] } | n
 
 function allFacilities(rows: SheetRow[]): CityStorageFacility[] {
   if (facilitiesCache?.rows === rows) return facilitiesCache.facilities;
-  const facilities = [...buildCityStorageFacilities(rows), ...OWNER_LISTINGS];
+  const facilities = withOwnerListings(buildCityStorageFacilities(rows));
   facilitiesCache = { rows, facilities };
   return facilities;
 }

@@ -178,7 +178,11 @@ export default function CityStorageResults({ city, facilities }: { city: string;
       // Balance distance and price: rank on each, then sort by the combined rank.
       const byPrice = [...sorted].sort((a, b) => lowestPrice(a) - lowestPrice(b));
       const byDistance = [...sorted].sort((a, b) => a.distanceMiles - b.distanceMiles);
-      const score = (facility: CityStorageFacility) => byPrice.indexOf(facility) + byDistance.indexOf(facility);
+      // Owner listings show no price, so they rank on distance alone.
+      const score = (facility: CityStorageFacility) => {
+        const distanceRank = byDistance.indexOf(facility);
+        return distanceRank + (Number.isFinite(lowestPrice(facility)) ? byPrice.indexOf(facility) : distanceRank);
+      };
       sorted.sort((a, b) => score(a) - score(b));
     }
     return sorted;
