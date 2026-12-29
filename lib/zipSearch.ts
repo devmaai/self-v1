@@ -1,5 +1,6 @@
 import type { CityStorageFacility } from "@/components/sections/CityStorageResults";
 import { getStorageRows, priceNumber, type SheetRow } from "@/lib/liveStorageData";
+import { OWNER_LISTINGS } from "@/lib/ownerListings";
 import { cityPageHref } from "@/lib/storageSearchLookup";
 import { US_STATE_NAMES } from "@/lib/usStates";
 import { normalizeZip } from "@/lib/zipCodes";
@@ -104,7 +105,7 @@ let facilitiesCache: { rows: SheetRow[]; facilities: CityStorageFacility[] } | n
 
 function allFacilities(rows: SheetRow[]): CityStorageFacility[] {
   if (facilitiesCache?.rows === rows) return facilitiesCache.facilities;
-  const facilities = buildCityStorageFacilities(rows);
+  const facilities = [...buildCityStorageFacilities(rows), ...OWNER_LISTINGS];
   facilitiesCache = { rows, facilities };
   return facilities;
 }
@@ -235,6 +236,6 @@ export async function searchStorageByZip(rawZip: string): Promise<ZipSearchResul
     nearbyZips,
     nearbyCities,
     lowestPrice: Number.isFinite(lowestPrice) ? lowestPrice : null,
-    hasLocalData: zipRows.length > 0,
+    hasLocalData: zipRows.length > 0 || OWNER_LISTINGS.some((listing) => listing.zip === zip),
   };
 }

@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import LocationPin from "@/components/ui/LocationPin";
 import FacilityMap from "@/components/sections/FacilityMap";
+import { trackFacilityWebsiteClick } from "@/lib/trackFacilityClick";
 
 export type CityStorageUnit = {
   size: string;
@@ -23,6 +24,10 @@ export type CityStorageFacility = {
   isNearby: boolean;
   latitude: number;
   longitude: number;
+  /** Set only on listings supplied by the facility owner. */
+  website?: string;
+  phone?: string;
+  accessHours?: string;
 };
 
 type SortOption = "recommended" | "price" | "distance";
@@ -102,6 +107,8 @@ function FacilityCard({ facility, city, mapIndex }: { facility: CityStorageFacil
           <span className="facility-distance">{facility.isNearby ? `${facility.city} · ${facility.distanceMiles.toFixed(1)} mi away` : `In ${city}`}</span>
           <h3><span className="facility-map-index" aria-label={`Map marker ${mapIndex}`}>{mapIndex}</span>{facility.name}</h3>
           <p>{facility.address}</p>
+          {facility.phone && <p><a href={`tel:${facility.phone.replace(/[^0-9+]/g, "")}`}>{facility.phone}</a></p>}
+          {facility.accessHours && <p>{facility.accessHours}</p>}
         </div>
         <div className="facility-pin"><LocationPin /></div>
       </div>
@@ -111,7 +118,7 @@ function FacilityCard({ facility, city, mapIndex }: { facility: CityStorageFacil
             <span className="facility-unit">{unit.size}</span>
             <span className="facility-price">
               {unit.regularPrice && unit.regularPrice !== unit.price && <del>{unit.regularPrice}</del>}
-              <strong>{unit.price}</strong>
+              {unit.price ? <strong>{unit.price}</strong> : "See website for rates"}
             </span>
           </div>
         ))}
@@ -122,8 +129,18 @@ function FacilityCard({ facility, city, mapIndex }: { facility: CityStorageFacil
         </button>
       )}
       <div className="facility-card-bottom">
-        <div className="facility-signals"><span className="facility-online">From live sheet</span></div>
+        <div className="facility-signals"><span className="facility-online">{facility.website ? "Listed by owner" : "From live sheet"}</span></div>
+        {facility.website ? (
+          <a
+            href={facility.website}
+            target="_blank"
+            rel="noopener"
+            onClick={() => trackFacilityWebsiteClick(facility.name, facility.website!)}
+            onAuxClick={(event) => { if (event.button === 1) trackFacilityWebsiteClick(facility.name, facility.website!); }}
+          >Visit website <span aria-hidden="true">↗</span></a>
+        ) : (
         <a href={`mailto:business@maai.agency?subject=${encodeURIComponent(`Quote request: ${facility.name}`)}&body=${encodeURIComponent(`Hi,\n\nI'd like a quote for ${facility.name} (${facility.address}).\n\nThanks!`)}`}>Get quote <span aria-hidden="true">↗</span></a>
+        )}
       </div>
     </article>
   );
